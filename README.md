@@ -2,7 +2,7 @@
 
 A mobile habit-building app that helps users develop healthy habits through progressive leveling and weekly task tracking. Built with React Native and Firebase.
 
-## 📱 Features
+## Features
 
 - **Progressive Leveling System**: Start at your current ability level (Levels 1-7) and progress gradually
 - **Weekly Task Tracking**: Complete main tasks and supporting tasks to build sustainable habits
@@ -14,7 +14,7 @@ A mobile habit-building app that helps users develop healthy habits through prog
 - **User Authentication**: Secure Firebase authentication
 - **Real-time Data**: Firestore database for instant progress syncing
 
-## 🎯 How It Works
+## How It Works
 
 1. **Sign Up/Login**: Create an account or sign in with email/password
 2. **Select Habit**: Choose a habit to work on (Running available in current version)
@@ -28,7 +28,7 @@ A mobile habit-building app that helps users develop healthy habits through prog
    - Miss main task 2 weeks → Adjust to easier level for better success
 7. **Reach Level 7**: Complete all levels and celebrate your achievement!
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend**: React Native with Expo
 - **Authentication**: Firebase Authentication
@@ -37,7 +37,7 @@ A mobile habit-building app that helps users develop healthy habits through prog
 - **UI Components**: React Native core components
 - **Icons**: Expo Vector Icons
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 
@@ -90,7 +90,7 @@ npx expo start
    - Or press `a` for Android emulator
    - Or press `i` for iOS simulator (Mac only)
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 EverGreenfinal/
@@ -126,7 +126,7 @@ EverGreenfinal/
 4. Click "Complete Week" when main task is done
 5. Or click "I didn't complete the main task" if you missed it
 
-## 🔥 Firebase Collections Structure
+## Firebase Collections Structure
 
 ### User_Habits Collection
 
@@ -154,7 +154,7 @@ EverGreenfinal/
 }
 ```
 
-## 🎯 Level System
+## Level System
 
 - **Level 1**: Foundation level for beginners
 - **Level 1.5**: Intermediate support level (appears only if struggling)
@@ -164,7 +164,7 @@ EverGreenfinal/
 
 **Note**: Half levels (1.5, 2.5, etc.) only appear when the system detects a user is struggling, providing a gentler progression path.
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - [ ] Additional habit categories (Healthy Eating, Reading, Prayer, Studying)
 - [ ] Social features and accountability partners
@@ -175,23 +175,22 @@ EverGreenfinal/
 - [ ] Habit streaks visualization
 - [ ] Export progress reports
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👥 Authors
+## Authors
 
 - **Salma** - [slmxx](https://github.com/slmxx)
 - **Najoua** - [mehiriznajoua](https://github.com/mehiriznajoua)
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Inspired by James Clear's "Atomic Habits"
 - Built with React Native and Expo
 - Firebase for backend services
 - Tree visualization concept for habit growth
 
-## 📧 Contact
 
 For questions or feedback, please open an issue on GitHub or contact the repository owner.
 
